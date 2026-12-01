@@ -7,7 +7,6 @@
 - diff-shared
 - update CLOUDE.md
 - diff-shared
-- diff-shared
 - refresh lock file
 - grammar fix
 
@@ -28,6 +27,7 @@
 ### Internal
 
 DevOps changes only.
+
 ## v2.1.8-preview.3 - 2026-10-15
 
 ### Internal
