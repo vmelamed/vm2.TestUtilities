@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.1.8-preview.8 - 2026-12-01
+
+### Internal
+
+- update the changelog
+
 ## v2.1.8-preview.7 - 2026-12-01
 
 ### Internal
