@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.1.9-preview.1 - 2026-12-01
+
+### Internal
+
+- update .gitignore
+
 ## v2.1.8 - 2026-12-01
 
 See prereleases below.
