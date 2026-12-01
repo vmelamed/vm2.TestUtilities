@@ -1,5 +1,16 @@
 # Changelog
 
+## v2.1.8-preview.7 - 2026-12-01
+
+### Internal
+
+- diff-shared
+- update CLOUDE.md
+- diff-shared
+- diff-shared
+- refresh lock file
+- grammar fix
+
 ## v2.1.8-preview.6 - 2026-10-25
 
 ### Fixed
